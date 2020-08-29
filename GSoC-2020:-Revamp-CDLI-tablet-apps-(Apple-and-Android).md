@@ -1,4 +1,4 @@
-This is an outline of the work done from June to August 2020 under the [Cuneiform Digital Library Initiative (CDLI)](https://cdli.ucla.edu/), funded as a Google Summer of Code project.
+This is an outline of the work done from June to August 2020 under the [Cuneiform Digital Library Initiative (CDLI)](https://cdli.ucla.edu/) as part of Google Summer of Code 2020.
 
 ## Project Overview
 
